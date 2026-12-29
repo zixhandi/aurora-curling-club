@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Curling Club — 4 ends, 48 stones, sweeping physics, hammer rule, 3 AI levels</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0a1830;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+    overflow: hidden;
+  }
+  #stage { position: relative; width: min(100vw, 160vh); line-height: 0; }
+  #game { width: 100%; height: auto; display: block; border-radius: 6px; touch-action: none; cursor: crosshair; }
+</style>
+</head>
+<body>
+<div id="stage" aria-label="Aurora Curling Club curling game">
+  <canvas id="game" width="1600" height="1000"></canvas>
+</div>
+<script src="src/rink-geometry.js"></script>
+<script src="src/physics-friction-collision-curl.js"></script>
+<script src="src/sweeping.js"></script>
+<script src="src/scoring-ends-hammer.js"></script>
+<script src="src/ai-opponent-strategy.js"></script>
+<script src="src/audio-synth.js"></script>
+<script src="src/arena-render.js"></script>
+<script src="src/hud-scoreboard.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
